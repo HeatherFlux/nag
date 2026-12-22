@@ -1,0 +1,8 @@
+# the five parts are standalone repos, tracked on their own
+/nag-backend/
+/nag-app/
+/nag-sdk/
+/nag-mcp/
+/nag-firmware/
+node_modules
+.env
