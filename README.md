@@ -11,4 +11,9 @@ Start with [ARCHITECTURE.md](ARCHITECTURE.md); status is in [SUMMARY.md](SUMMARY
 - [nag-mcp](https://github.com/HeatherFlux/nag-mcp) – MCP server
 - [nag-firmware](https://github.com/HeatherFlux/nag-firmware) – ESP32-C6 puck firmware (untested on hardware)
 
-License: not yet chosen.
+## License
+
+- **Code** (source, firmware, scripts, config) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **Documentation and design files** (READMEs, ARCHITECTURE.md, SUMMARY.md, DECISIONS.md, diagrams, hardware/3D-printable designs) are licensed under [CC BY-NC-SA 4.0](LICENSE-docs).
+
+You may use, study, remix and share this for non-commercial purposes. Commercial use is not permitted: you may not sell it or build a commercial product from it. To ask about anything else, contact the repository owner.
